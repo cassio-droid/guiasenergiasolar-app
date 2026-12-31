@@ -1,0 +1,46 @@
+ELETEC ENERGIA SOLAR LTDA — SITE INSTITUCIONAL
+================================================
+
+ARQUIVOS
+- index.html: página principal (landing page).
+- sobre.html: apresentação institucional.
+- privacidade.html: política de privacidade.
+- termos.html: termos de uso.
+- assets/style.css: estilos personalizados.
+- assets/script.js: ano automático e formulário de contato.
+
+COMO VISUALIZAR
+1. Extraia todos os arquivos do ZIP para uma pasta.
+2. Mantenha a estrutura de pastas como está.
+3. Abra index.html no navegador.
+4. Para publicar, envie todos os arquivos e a pasta assets para a hospedagem, mantendo a estrutura.
+
+TECNOLOGIAS
+- HTML5, CSS3 e Bootstrap 5.3.3.
+- Bootstrap Icons.
+- Fontes Google Fonts.
+- Fotografias ilustrativas hospedadas no Unsplash (carregamento externo).
+É necessária conexão com a internet para carregar Bootstrap, ícones, fontes e fotografias externas.
+
+FORMULÁRIO
+O formulário prepara uma mensagem usando o aplicativo de e-mail padrão do visitante (mailto).
+Ele não salva nem transmite os dados para um servidor. Para receber formulários diretamente em um painel,
+será necessário integrar um backend ou serviço de formulários e atualizar a Política de Privacidade.
+
+ANTES DE PUBLICAR / GOOGLE ADS
+- Confira todos os dados cadastrais, endereço, telefone e e-mail.
+- Confirme quais serviços a empresa efetivamente oferece e ajuste os textos se necessário.
+- Revise juridicamente a Política de Privacidade e os Termos de Uso para refletirem os processos reais.
+- Se instalar Google Ads tags, Analytics, pixels, cookies, mapas ou outros rastreadores, implemente
+  os avisos/consentimentos aplicáveis e atualize a Política de Privacidade.
+- Verifique a política de destino e os requisitos de publicidade do Google Ads.
+- As imagens são ilustrativas e carregadas de URLs do Unsplash; substitua-as pelas imagens da empresa
+  quando desejar. A licença e os termos do provedor devem ser consultados antes do uso comercial.
+- O site não promete economia, retorno financeiro, aprovação técnica ou disponibilidade de serviço.
+
+DADOS INSTITUCIONAIS INCLUÍDOS
+Eletec Energia Solar LTDA
+CNPJ 02.318.696/0001-24
+Distrito Baixo de São Miguel, 3150, Área Rural, Poço Branco/RN, CEP 59560-000
+cassio@rmfernandes.com
+(84) 99947-9630
